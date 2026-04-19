@@ -1,0 +1,2 @@
+# smart-vision-Ai-based-sign-language-recognition-of-Fruits-Vegetables-using-hand-gesture
+This project aims to develop a system for identifying Indian Sign Language (ISL) gestures representing fruits and vegetables. It may include image processing, video processing and machine learning models to detect and classify hand gestures, promoting inclusive communication and educational support for the deaf and hard-of-hearing community.
